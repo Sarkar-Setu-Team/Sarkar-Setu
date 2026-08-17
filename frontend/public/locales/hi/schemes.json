@@ -1,0 +1,26 @@
+{
+  "title": "योजना खोजें",
+  "subtitle": "श्रेणी के अनुसार खोजें या ब्राउज़ करें",
+  "searchPlaceholder": "योजनाएं, लाभ खोजें...",
+  "categories": {
+    "all": "सभी",
+    "education": "शिक्षा",
+    "housing": "आवास",
+    "employment": "रोज़गार",
+    "health": "स्वास्थ्य",
+    "agriculture": "कृषि"
+  },
+  "noResults": "कोई योजना नहीं मिली",
+  "noResultsDesc": "कृपया अलग खोज शब्द या श्रेणी आज़माएं",
+  "checkEligibility": "पूर्ण पात्रता जांचें",
+  "askAI": "एआई सहायक से पूछें",
+  "tabs": { "overview": "अवलोकन", "benefits": "लाभ", "documents": "आवश्यक दस्तावेज़" },
+  "eligibilityResult": {
+    "eligible": "आप पात्र हैं",
+    "notEligible": "आप पात्र नहीं हैं",
+    "moreInfo": "अधिक जानकारी आवश्यक है",
+    "missingFieldsNote": "पात्रता जांचने के लिए कृपया ये प्रोफ़ाइल फ़ील्ड पूरी करें:",
+    "passed": "उत्तीर्ण",
+    "failed": "असफल"
+  }
+}

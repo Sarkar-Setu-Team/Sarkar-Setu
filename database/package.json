@@ -1,0 +1,25 @@
+{
+  "name": "sarkar-setu-database",
+  "version": "1.0.0",
+  "scripts": {
+    "seed": "ts-node scripts/runSeeders.ts",
+    "seed:users": "ts-node seeders/seedUsers.ts",
+    "seed:schemes": "ts-node seeders/seedSchemes.ts",
+    "seed:rules": "ts-node seeders/seedEligibilityRules.ts",
+    "seed:documents": "ts-node seeders/seedDocumentRequirements.ts",
+    "seed:language": "ts-node seeders/seedLanguageContent.ts",
+    "reset": "ts-node scripts/resetDatabase.ts",
+    "export": "ts-node scripts/exportSchemeData.ts"
+  },
+  "dependencies": {
+    "@types/bcrypt": "^6.0.0",
+    "bcrypt": "^6.0.0",
+    "dotenv": "^16.4.5",
+    "mongoose": "^8.4.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.12.12",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.5"
+  }
+}

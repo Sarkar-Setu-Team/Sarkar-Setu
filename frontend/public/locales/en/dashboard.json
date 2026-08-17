@@ -1,0 +1,22 @@
+{
+  "welcome_message": "Find. Check. Apply.",
+  "welcome_highlight": "Benefit.",
+  "welcome_subtitle": "Namaste {{name}} — discover all government schemes you're eligible for, track documents, deadlines & renewals, all in one place.",
+  "eligible_schemes": "Eligible Schemes For You",
+  "renewal_reminders": "Renewal Reminders",
+  "document_readiness": "Document Readiness",
+  "upcoming_deadlines": "Upcoming Deadlines",
+  "stats": {
+    "eligible": "Eligible Schemes",
+    "applications": "Applications",
+    "missingDocs": "Missing Docs",
+    "deadlines": "Upcoming Deadlines"
+  },
+  "features": {
+    "eligibility": { "title": "Eligibility Rules", "desc": "Automatically check schemes you qualify for" },
+    "documents": { "title": "Document Checklist", "desc": "Know which documents are needed" },
+    "deadlines": { "title": "Deadline Tracking", "desc": "Never miss an important last date" },
+    "renewals": { "title": "Renewal Reminders", "desc": "Get notified for timely renewals" },
+    "language": { "title": "Local Language Support", "desc": "Information in your preferred language" }
+  }
+}

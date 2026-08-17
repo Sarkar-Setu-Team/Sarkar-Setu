@@ -1,0 +1,28 @@
+{
+  "appName": "Sarkar Setu",
+  "tagline": "Your Gateway to Government Benefits",
+  "nav": {
+    "dashboard": "Dashboard",
+    "profile": "My Profile",
+    "search": "Scheme Search",
+    "benefits": "My Benefits",
+    "documents": "Documents",
+    "deadlines": "Deadlines",
+    "renewals": "Renewals",
+    "voiceAssistant": "AI Assistant",
+    "help": "Help & Support"
+  },
+  "buttons": {
+    "login": "Log In",
+    "signup": "Sign Up",
+    "logout": "Log Out",
+    "save": "Save",
+    "viewAll": "View All",
+    "saveProfile": "Save Profile",
+    "saving": "Saving..."
+  },
+  "toast": {
+    "profileSaved": "Profile saved successfully",
+    "profileSaveFailed": "Could not save profile. Please try again."
+  }
+}

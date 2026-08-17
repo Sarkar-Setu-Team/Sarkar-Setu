@@ -1,0 +1,13 @@
+{
+  "name": "sarkar-setu-ai-assistant",
+  "version": "1.0.0",
+  "description": "Standalone AI supporting layer for Sarkar Setu — scheme discovery and eligibility explanation only. Never makes eligibility decisions.",
+  "main": "services/discoveryService.ts",
+  "dependencies": {
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.5",
+    "@types/node": "^20.12.12"
+  }
+}

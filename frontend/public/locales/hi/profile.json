@@ -1,0 +1,19 @@
+{
+  "title": "मेरी प्रोफ़ाइल",
+  "subtitle": "इसे अपडेट रखें — इसी से हम आपको योग्य योजनाओं से मिलाते हैं",
+  "fields": {
+    "age": "आयु",
+    "gender": "लिंग",
+    "genderOptions": { "select": "लिंग चुनें", "male": "पुरुष", "female": "महिला", "other": "अन्य" },
+    "state": "राज्य",
+    "stateSelect": "राज्य चुनें",
+    "district": "जिला",
+    "districtSelect": "जिला चुनें",
+    "occupation": "व्यवसाय",
+    "isStudent": "मैं वर्तमान में एक छात्र हूँ",
+    "annualIncome": "वार्षिक आय (₹)",
+    "category": "श्रेणी",
+    "categorySelect": "श्रेणी चुनें",
+    "familySize": "परिवार का आकार"
+  }
+}

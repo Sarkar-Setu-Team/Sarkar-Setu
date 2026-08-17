@@ -1,0 +1,26 @@
+{
+  "title": "Find a Scheme",
+  "subtitle": "Search or browse by category",
+  "searchPlaceholder": "Search schemes, benefits...",
+  "categories": {
+    "all": "All",
+    "education": "Education",
+    "housing": "Housing",
+    "employment": "Employment",
+    "health": "Health",
+    "agriculture": "Agriculture"
+  },
+  "noResults": "No schemes found",
+  "noResultsDesc": "Try a different search term or category",
+  "checkEligibility": "Check Full Eligibility",
+  "askAI": "Ask AI Assistant",
+  "tabs": { "overview": "Overview", "benefits": "Benefits", "documents": "Documents Required" },
+  "eligibilityResult": {
+    "eligible": "You are Eligible",
+    "notEligible": "You are Not Eligible",
+    "moreInfo": "More Information Needed",
+    "missingFieldsNote": "Please complete these profile fields to check eligibility:",
+    "passed": "Passed",
+    "failed": "Failed"
+  }
+}

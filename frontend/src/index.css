@@ -1,0 +1,227 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-primary: #0F7A6B;
+  --color-primary-light: #14A085;
+  --color-primary-dark: #0A5A4F;
+
+  --color-saffron: #FF9933;
+
+  --color-accent: #E8F5F1;
+
+  --color-white: #FFFFFF;
+  --color-surface: #FAFCFB;
+
+  --color-border: #E1EBE7;
+
+  --color-text: #152A26;
+  --color-text-muted: #5C7570;
+
+  --color-success: #1E8E5A;
+  --color-warning: #D9A441;
+  --color-danger: #D9534F;
+}
+
+[data-theme="dark"] {
+  --color-primary: #14A085;
+  --color-primary-light: #1BC0A0;
+  --color-primary-dark: #0F7A6B;
+
+  --color-accent: #12211E;
+
+  --color-white: #16221F;
+  --color-surface: #101A18;
+
+  --color-border: #2A3B36;
+
+  --color-text: #EAF3F0;
+  --color-text-muted: #A5B8B2;
+}
+
+/* -----------------------------
+   Global
+----------------------------- */
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+
+  background-color: var(--color-surface);
+  color: var(--color-text);
+
+  font-family:
+    'Inter',
+    -apple-system,
+    BlinkMacSystemFont,
+    sans-serif;
+
+  scroll-behavior: smooth;
+
+  transition:
+    background-color 0.25s ease,
+    color 0.25s ease;
+}
+
+/* -----------------------------
+   Inputs / Selects
+----------------------------- */
+
+input,
+select,
+textarea {
+  color: var(--color-text);
+  background-color: var(--color-surface);
+  border-color: var(--color-border);
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: var(--color-text-muted);
+}
+
+select {
+  color-scheme: light;
+}
+
+[data-theme="dark"] select {
+  color-scheme: dark;
+}
+
+/*
+  Native dropdown options need their own
+  background/text colors in dark mode.
+*/
+select option {
+  background-color: var(--color-white);
+  color: var(--color-text);
+}
+
+[data-theme="dark"] select option {
+  background-color: #16221F;
+  color: #EAF3F0;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+}
+
+/* -----------------------------
+   Scrollbar
+----------------------------- */
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-primary-light);
+  border-radius: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-accent);
+}
+
+/* -----------------------------
+   Primary Gradient
+----------------------------- */
+
+.gradient-primary {
+  background: linear-gradient(
+    135deg,
+    var(--color-primary) 0%,
+    var(--color-primary-light) 100%
+  );
+}
+
+/* -----------------------------
+   Gradient Text
+----------------------------- */
+
+.text-gradient-primary {
+  background: linear-gradient(
+    135deg,
+    var(--color-primary) 0%,
+    var(--color-primary-light) 100%
+  );
+
+  -webkit-background-clip: text;
+  background-clip: text;
+
+  color: transparent;
+}
+
+/* -----------------------------
+   Card Shadow
+----------------------------- */
+
+.card-shadow {
+  box-shadow:
+    0 3px 16px rgba(15, 122, 107, 0.08);
+}
+
+.card-shadow-hover {
+  box-shadow:
+    0 10px 32px rgba(15, 122, 107, 0.14);
+}
+
+[data-theme="dark"] .card-shadow {
+  box-shadow:
+    0 3px 16px rgba(0, 0, 0, 0.3);
+}
+
+[data-theme="dark"] .card-shadow-hover {
+  box-shadow:
+    0 10px 32px rgba(0, 0, 0, 0.4);
+}
+
+/* -----------------------------
+   Existing bg-white components
+----------------------------- */
+
+[data-theme="dark"] .bg-white {
+  background-color: var(--color-white) !important;
+}
+
+/* -----------------------------
+   Tricolor Bar
+----------------------------- */
+
+.tricolor-bar {
+  height: 3px;
+
+  background: linear-gradient(
+    90deg,
+    var(--color-saffron) 0% 33%,
+    #ffffff 33% 66%,
+    #138808 66% 100%
+  );
+}
+
+/* -----------------------------
+   Profile specific helpers
+----------------------------- */
+
+.profile-select {
+  color: var(--color-text);
+  background-color: var(--color-surface);
+}
+
+[data-theme="dark"] .profile-select {
+  color: #EAF3F0;
+  background-color: #101A18;
+}
+
+[data-theme="dark"] .profile-select option {
+  color: #EAF3F0;
+  background-color: #16221F;
+}

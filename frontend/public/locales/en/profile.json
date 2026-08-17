@@ -1,0 +1,19 @@
+{
+  "title": "My Profile",
+  "subtitle": "Keep this updated — it's what we use to match you with eligible schemes",
+  "fields": {
+    "age": "Age",
+    "gender": "Gender",
+    "genderOptions": { "select": "Select Gender", "male": "Male", "female": "Female", "other": "Other" },
+    "state": "State",
+    "stateSelect": "Select State",
+    "district": "District",
+    "districtSelect": "Select District",
+    "occupation": "Occupation",
+    "isStudent": "I am currently a student",
+    "annualIncome": "Annual Income (₹)",
+    "category": "Category",
+    "categorySelect": "Select Category",
+    "familySize": "Family Size"
+  }
+}

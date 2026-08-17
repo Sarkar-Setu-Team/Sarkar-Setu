@@ -1,0 +1,17 @@
+{
+  "title": "Voice Assistant",
+  "subtitle": "Bolke puchhiye — \"Mujhe education ke liye scheme chahiye\"",
+  "listening": "Listening... tap to stop",
+  "processing": "Processing...",
+  "tapToSpeak": "Tap to speak",
+  "preferTyping": "Prefer typing instead?",
+  "switchToVoice": "Switch back to voice",
+  "typePlaceholder": "Type your question... (e.g. Mujhe scholarship chahiye)",
+  "tryAsking": "Try asking:",
+  "suggestions": [
+    "Mujhe education ke liye scheme chahiye",
+    "Main housing scheme ke liye eligible hoon?",
+    "Kaunse documents chahiye scholarship ke liye?"
+  ],
+  "notConfigured": "Voice assistant is being set up — please try again shortly, or use text chat below."
+}

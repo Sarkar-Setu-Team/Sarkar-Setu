@@ -1,0 +1,17 @@
+{
+  "title": "Your Documents",
+  "subtitle": "Upload documents or photos so we can verify your eligibility readiness",
+  "overallReadiness": "Overall Readiness",
+  "readySummary": "{{available}} of {{total}} documents ready",
+  "uploadPdf": "Upload PDF Document",
+  "uploadPhoto": "Upload Photo / ID Proof",
+  "pdfHint": "PDF only, up to 10MB",
+  "imageHint": "JPG, PNG, or WEBP — up to 10MB",
+  "status": { "available": "Available", "missing": "Missing", "expiring": "Expiring Soon" },
+  "noDocuments": "No documents yet",
+  "noDocumentsDesc": "Documents will appear here once schemes require them",
+  "confirmUpload": "Confirm Upload",
+  "uploading": "Uploading...",
+  "confirmAndUpload": "Confirm & Upload",
+  "whichDocument": "Which document is this? (e.g. Aadhaar Card)"
+}
